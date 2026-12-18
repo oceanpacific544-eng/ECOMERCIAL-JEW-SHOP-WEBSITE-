@@ -6,6 +6,9 @@
   <a href="https://github.com/oceanpacific544-eng?tab=repositories">
     <img src="https://img.shields.io/github/followers/oceanpacific544-eng?label=Followers&style=flat&color=2ea44f" alt="GitHub followers" />
   </a>
+  <a href="https://kala-karat-heritage-handmade-fine-jewelry.ai.studio/">
+    <img src="https://img.shields.io/badge/Kala%20Karat-Live%20Store-d4af37?style=flat-square" alt="Kala Karat Live Store" />
+  </a>
   <img src="https://img.shields.io/badge/Mode-Animated-ff69b4?style=flat-square" alt="Animated Mode" />
 </p>
 
@@ -13,7 +16,7 @@
 
 ### 🚀 About Me (Animated)
 
-- 🔭 Currently working on **[E-Commerce Jewelry Shop Website](https://github.com/oceanpacific544-eng/ECOMERCIAL-JEW-SHOP-WEBSITE-)** & **[AI Studio App](https://aistudio.google.com/apps/51e8e97a-4283-4458-b22b-bb2ba67b57ee?showPreview=true&showAssistant=true)**
+- 🔭 Currently working on **[E-Commerce Jewelry Shop Website](https://github.com/oceanpacific544-eng/ECOMERCIAL-JEW-SHOP-WEBSITE-)**, **[Kala Karat Live App](https://kala-karat-heritage-handmade-fine-jewelry.ai.studio/)**, & **[AI Studio App](https://aistudio.google.com/apps/51e8e97a-4283-4458-b22b-bb2ba67b57ee?showPreview=true&showAssistant=true)**
 - 🌱 Currently learning **Operating Systems (OS internals & Linux systems)**
 - 📝 Regularly writing about **Ethical Hacking & Hacker Life** *(add your blog/Medium/Hashnode link here)*
 - 💬 Ask me about **Full Stack Web Development & Security Mindset**
@@ -56,9 +59,18 @@
 
 | Project | Description | Links |
 | :--- | :--- | :--- |
-| **E-Commerce Jewelry Shop Website** | Online jewelry storefront with product showcase and shopping features. | [Repo](https://github.com/oceanpacific544-eng/ECOMERCIAL-JEW-SHOP-WEBSITE-) |
+| **Kala Karat — Heritage Handmade Fine Jewelry** | Live storefront showcasing handmade fine jewelry collections. | [Live App](https://kala-karat-heritage-handmade-fine-jewelry.ai.studio/) |
+| **E-Commerce Jewelry Shop Website** | Online jewelry storefront repository with product showcase and shopping features. | [Repo](https://github.com/oceanpacific544-eng/ECOMERCIAL-JEW-SHOP-WEBSITE-) |
 | **AI Studio Web App** | Interactive AI-powered application built on Google AI Studio. | [Live App](https://aistudio.google.com/apps/51e8e97a-4283-4458-b22b-bb2ba67b57ee?showPreview=true&showAssistant=true) |
-| **Project Title #3** | *Add a 1-line summary of your third best repository or security/tool project.* | [Repo](https://github.com/oceanpacific544-eng/REPO_NAME_3) |
+
+---
+
+### 🌐 Live Web & Deployment
+
+| Target | URL | Status |
+| :--- | :--- | :--- |
+| **Kala Karat Live Store** | [kala-karat-heritage-handmade-fine-jewelry.ai.studio](https://kala-karat-heritage-handmade-fine-jewelry.ai.studio/) | Live |
+| **Repository** | [ECOMERCIAL-JEW-SHOP-WEBSITE-](https://github.com/oceanpacific544-eng/ECOMERCIAL-JEW-SHOP-WEBSITE-) | Source |
 
 ---
 
